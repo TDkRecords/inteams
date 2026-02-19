@@ -1,28 +1,68 @@
+<script>
+    import ProductCard from "$lib/components/ProductCard.svelte";
+</script>
+
 <section class="px-6 py-20">
     <div class="max-w-6xl mx-auto">
         <h2 class="text-3xl md:text-4xl font-bold text-center">
             Productos destacados
         </h2>
 
-        <div class="mt-12 grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="mt-12 grid sm:grid-cols-2 md:grid-cols-3 gap-8">
             <div class="space-y-4">
-                <div class="h-40 bg-gray-800 rounded-xl"></div>
-                <p class="text-gray-300 font-medium">Audífonos</p>
+                <ProductCard
+                    title="Audífonos"
+                    image="/images/audifonos.jpg"
+                    alt="Audífonos"
+                />
             </div>
 
             <div class="space-y-4">
-                <div class="h-40 bg-gray-800 rounded-xl"></div>
-                <p class="text-gray-300 font-medium">Smartwatches</p>
+                <ProductCard
+                    title="Esferas"
+                    image="/images/esferas.jpg"
+                    alt="Esferas"
+                />
             </div>
 
             <div class="space-y-4">
-                <div class="h-40 bg-gray-800 rounded-xl"></div>
-                <p class="text-gray-300 font-medium">Gadgets</p>
+                <ProductCard
+                    title="Parlantes"
+                    image="/images/parlantes.jpg"
+                    alt="Parlantes"
+                />
             </div>
 
             <div class="space-y-4">
-                <div class="h-40 bg-gray-800 rounded-xl"></div>
-                <p class="text-gray-300 font-medium">Gaming</p>
+                <ProductCard
+                    title="Karaokes"
+                    image="/images/karaoke.jpg"
+                    alt="Karaokes"
+                />
+            </div>
+
+            <div class="space-y-4">
+                <ProductCard
+                    title="Termos"
+                    image="/images/termos.jpg"
+                    alt="Termos"
+                />
+            </div>
+
+            <div class="space-y-4">
+                <ProductCard
+                    title="Rasuradoras"
+                    image="/images/rasuradoras.jpg"
+                    alt="Rasuradoras"
+                />
+            </div>
+
+            <div class="space-y-4">
+                <ProductCard
+                    title="Maquinas de cortar"
+                    image="/images/Maquinas-de-corte.jpg"
+                    alt="Maquinas de cortar"
+                />
             </div>
         </div>
     </div>
