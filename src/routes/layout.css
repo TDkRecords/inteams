@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+:root {
+    --fs-h1: clamp(2.2rem, 4.5vw, 3.8rem);
+    --fs-h2: clamp(1.6rem, 3vw, 2.4rem);
+    --fs-body: clamp(1rem, 1.1vw, 1.15rem);
+}
+
+h1 {
+    font-size: var(--fs-h1);
+}
+
+h2 {
+    font-size: var(--fs-h2);
+}
+
+h1,h2 {
+    line-height: 1.1;
+}
+
+p {
+    font-size: var(--fs-body);
+    line-height: 1.6;
+}
+
