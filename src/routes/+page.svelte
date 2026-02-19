@@ -45,7 +45,7 @@
 
 <style>
   .big-card-one {
-    background-image: url("/images/bg-big-card-one.jpg");
+    background-image: url("/images/bg-big-card-one.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -53,7 +53,7 @@
   }
 
   .big-card-two {
-    background-image: url("/images/bg-big-card-two.jpg");
+    background-image: url("/images/bg-big-card-two.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -61,7 +61,7 @@
   }
 
   .footer-card {
-    background-image: url("/images/bg-hero.jpg");
+    background-image: url("/images/bg-hero.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

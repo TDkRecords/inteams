@@ -12,7 +12,7 @@
             <div class="space-y-4">
                 <ProductCard
                     title="Audífonos"
-                    image="/images/audifonos.jpg"
+                    image="/images/audifonos.webp"
                     alt="Audífonos"
                 />
             </div>
@@ -20,7 +20,7 @@
             <div class="space-y-4">
                 <ProductCard
                     title="Esferas"
-                    image="/images/esferas.jpg"
+                    image="/images/esferas.webp"
                     alt="Esferas"
                 />
             </div>
@@ -28,7 +28,7 @@
             <div class="space-y-4">
                 <ProductCard
                     title="Parlantes"
-                    image="/images/parlantes.jpg"
+                    image="/images/parlantes.webp"
                     alt="Parlantes"
                 />
             </div>
@@ -36,7 +36,7 @@
             <div class="space-y-4">
                 <ProductCard
                     title="Karaokes"
-                    image="/images/karaoke.jpg"
+                    image="/images/karaoke.webp"
                     alt="Karaokes"
                 />
             </div>
@@ -44,7 +44,7 @@
             <div class="space-y-4">
                 <ProductCard
                     title="Termos"
-                    image="/images/termos.jpg"
+                    image="/images/termos.webp"
                     alt="Termos"
                 />
             </div>
@@ -52,7 +52,7 @@
             <div class="space-y-4">
                 <ProductCard
                     title="Rasuradoras"
-                    image="/images/rasuradoras.jpg"
+                    image="/images/rasuradoras.webp"
                     alt="Rasuradoras"
                 />
             </div>
@@ -60,7 +60,7 @@
             <div class="space-y-4">
                 <ProductCard
                     title="Maquinas de cortar"
-                    image="/images/Maquinas-de-corte.jpg"
+                    image="/images/Maquinas-de-corte.webp"
                     alt="Maquinas de cortar"
                 />
             </div>

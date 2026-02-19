@@ -7,7 +7,7 @@
         <div class="grid lg:grid-cols-2 md:grid-cols-1 sm:grid-cols-1">
             <div class="flex justify-center p-5">
                 <img
-                    src="/images/InTeamsLogo.jpeg"
+                    src="/images/InTeamsLogo.webp"
                     alt="Inteams logo"
                     class="rounded-full border-2 border-white/25 lg:w-120 md:w-100 sm:w-80"
                 />
@@ -45,7 +45,7 @@
 
 <style>
     .header-container {
-        background-image: url("/images/bg-hero.jpg");
+        background-image: url("/images/bg-hero.webp");
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
