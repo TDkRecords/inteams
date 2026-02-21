@@ -15,7 +15,7 @@
             <div class="flex flex-col justify-center px-5">
                 <div>
                     <h1 class="font-semibold">Lo ves, te gusta, lo pides.</h1>
-                    <p>
+                    <p class="mt-2">
                         Esferas, smartwatches, gadgets y mucho más con pagos
                         contraentrega.
                     </p>

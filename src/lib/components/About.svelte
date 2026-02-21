@@ -1,5 +1,5 @@
 <section class="px-6 py-20">
-    <div class="max-w-5xl mx-auto text-center">
+    <div class="max-w-5xl mx-auto text-center bg-black/50 p-8 rounded-xl">
         <h2 class="text-3xl font-bold">Compra fácil y segura</h2>
 
         <div class="mt-12 grid md:grid-cols-3 gap-10 text-gray-400">

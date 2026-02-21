@@ -1,5 +1,23 @@
 <script>
     import ProductCard from "$lib/components/ProductCard.svelte";
+    let products = [
+        {
+            title: "Audifonos",
+            alt: "audifonos-image",
+        },
+        {
+            title: "Microfonos",
+            alt: "microfonos-image",
+        },
+        {
+            title: "Rasuradoras",
+            alt: "rasuradora-image",
+        },
+        {
+            title: "Altavoces",
+            alt: "altavoces-image",
+        },
+    ];
 </script>
 
 <section class="px-6 py-20">
@@ -9,7 +27,19 @@
         </h2>
 
         <div class="mt-12 grid sm:grid-cols-2 md:grid-cols-3 gap-8">
-            <div class="space-y-4">
+            {#each products as product}
+                <div class="bg-gray-500 rounded-2xl border-2 border-gray-500">
+                    <ProductCard
+                        title={product.title}
+                        image={product.image
+                            ? product.image
+                            : "/images/product-not-found.png"}
+                        alt={product.image}
+                    />
+                </div>
+            {/each}
+
+            <!-- <div class="space-y-4">
                 <ProductCard
                     title="Audífonos"
                     image="/images/audifonos.webp"
@@ -63,7 +93,7 @@
                     image="/images/Maquinas-de-corte.webp"
                     alt="Maquinas de cortar"
                 />
-            </div>
+            </div> -->
         </div>
     </div>
 </section>
